@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segurança Digital e LGPD para Todos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de Acessibilidade no Topo -->
+  <div class="barra-acessibilidade" role="region" aria-label="Opções de acessibilidade">
+    <span><strong>Acessibilidade:</strong></span>
+    <button onclick="mudarFonte(2)" aria-label="Aumentar tamanho da letra">A+ Aumentar Letra</button>
+    <button onclick="mudarFonte(-2)" aria-label="Diminuir tamanho da letra">A- Diminuir Letra</button>
+    <button onclick="alternarContraste()" aria-label="Ativar ou desativar alto contraste">🌓 Alto Contraste</button>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header>
+    <div class="container">
+      <h1>Internet Segura e Seus Direitos (LGPD)</h1>
+      <p class="subtitulo">Um guia simples, claro e acessível para navegar sem medo e proteger seus dados pessoais.</p>
+      
+      <nav aria-label="Navegação principal">
+        <a href="#lgpd">O que é LGPD?</a>
+        <a href="#seguranca">Dicas de Segurança</a>
+        <a href="#direitos">Seus Direitos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="container">
+
+    <!-- Seção 1: O que é a LGPD -->
+    <section id="lgpd" class="cartao">
+      <h2>1. O que é a LGPD?</h2>
+      <p>
+        A <strong>Lei Geral de Proteção de Dados (LGPD)</strong> é uma lei brasileira que protege as suas informações pessoais — como seu nome, CPF, telefone, endereço e dados bancários.
+      </p>
+      <p>
+        Na prática, ela garante que <strong>você é o dono dos seus dados</strong>. Nenhuma empresa pode usar ou compartilhar suas informações sem explicar claramente o motivo e pedir sua permissão.
+      </p>
+    </section>
+
+    <!-- Seção 2: Dicas Práticas de Segurança -->
+    <section id="seguranca" class="cartao">
+      <h2>2. Como se Proteger na Internet</h2>
+      <ul class="lista-dicas">
+        <li>
+          <strong>Nunca passe senhas ou códigos por mensagem:</strong> Bancos e órgãos do governo nunca pedem sua senha ou código do WhatsApp por telefone ou SMS.
+        </li>
+        <li>
+          <strong>Desconfie de promoções milagrosas:</strong> Se receber um link dizendo que você ganhou um prêmio ou precisa atualizar um cadastro urgente, não clique. Fale antes com alguém de confiança.
+        </li>
+        <li>
+          <strong>Crie senhas fáceis de lembrar, mas difíceis de adivinhar:</strong> Misture palavras com números (exemplo: <em>Amor@2026</em>) e anote em um caderno guardado em casa, nunca no celular.
+        </li>
+        <li>
+          <strong>Ative a confirmação em duas etapas:</strong> No WhatsApp, peça ajuda para ativar o PIN de segurança nas configurações. Isso impede que clonem seu número.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Seção 3: Direitos do Cidadão -->
+    <section id="direitos" class="cartao">
+      <h2>3. Quais são os seus direitos pela LGPD?</h2>
+      <div class="grade-direitos">
+        <div class="bloco-direito">
+          <h3>Saber o que sabem sobre você</h3>
+          <p>Você pode perguntar a qualquer empresa quais dados seus ela tem guardados.</p>
+        </div>
+        <div class="bloco-direito">
+          <h3>Corrigir informações</h3>
+          <p>Se algum dado seu estiver errado ou desatualizado, você tem o direito de exigir a correção.</p>
+        </div>
+        <div class="bloco-direito">
+          <h3>Pedir a exclusão</h3>
+          <p>Você pode solicitar que seus dados sejam apagados quando não quiser mais usar um serviço.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé com Aviso de Privacidade (Aplicação prática da LGPD) -->
+  <footer>
+    <div class="container">
+      <p><strong>Aviso de Privacidade (LGPD):</strong> Este site é educativo e <strong>não coleta, armazena ou compartilha</strong> nenhum dado pessoal dos visitantes.</p>
+      <p>Projeto desenvolvido com foco em Acessibilidade Digital e Inclusão — 4º Bimestre.</p>
+    </div>
+  </footer>
+
+  <!-- Script simples para os botões de acessibilidade funcionarem -->
+  <script>
+    let tamanhoAtual = 20;
+
+    function mudarFonte(valor) {
+      tamanhoAtual += valor;
+      if (tamanhoAtual < 16) tamanhoAtual = 16;
+      if (tamanhoAtual > 30) tamanhoAtual = 30;
+      document.documentElement.style.fontSize = tamanhoAtual + "px";
+    }
+
+    function alternarContraste() {
+      document.body.classList.toggle("alto-contraste");
+    }
+  </script>
+
+</body>
+</html>
